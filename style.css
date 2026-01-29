@@ -1,0 +1,193 @@
+* { 
+    margin: 0; padding: 0; box-sizing: border-box; 
+}
+
+body { 
+    font-family: 'Arial', sans-serif; line-height: 1.6; color: #fff; background: #1a1a2e; overflow-x: hidden; 
+}
+        
+/* Шапка */
+header { 
+    position: fixed; 
+    top: 0; 
+    width: 100%; 
+    background: rgba(0,0,0,0.9); 
+    padding: 1rem 0; z-index: 1000; 
+}
+
+nav { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 0 2rem; 
+}
+
+nav h1 { 
+    font-size: 1.5rem; 
+}
+
+nav ul { 
+    display: flex; 
+    list-style: none; 
+}
+
+nav li { 
+    margin-left: 2rem; 
+}
+
+nav a { 
+    color: #fff; 
+    text-decoration: none; 
+    transition: color 0.3s; 
+}
+
+nav a:hover { 
+    color: #ff6b6b; 
+}
+        
+/* Герой */
+#hero { 
+    height: 100vh; 
+    background: linear-gradient(135deg, #16213e, #0f3460); 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; text-align: center; 
+    border-radius: 50px; 
+}
+
+#hero h1 { 
+    font-size: 4rem; margin-bottom: 1rem; animation: fadeInUp 1s ease; 
+}
+
+#hero p 
+{ 
+    font-size: 1.5rem; 
+    margin-bottom: 2rem; 
+    animation: fadeInUp 1s ease 0.2s both; 
+}
+
+.btn { 
+    background: #ff6b6b; 
+    color: #fff; padding: 1rem 2rem; 
+    text-decoration: none; 
+    border-radius: 50px; 
+    font-size: 1.2rem; 
+    transition: transform 0.3s, box-shadow 0.3s; 
+    animation: fadeInUp 1s ease 0.4s both; 
+}
+
+.btn:hover { 
+    transform: scale(1.05); 
+    box-shadow: 0 10px 20px rgba(255,107,107,0.4); 
+}
+        
+/* Секции */
+section { 
+    padding: 5rem 2rem; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+
+h2 { 
+    font-size: 3rem; 
+    text-align: center; 
+    margin-bottom: 3rem; 
+    color: #ff6b6b; 
+}
+        
+#about { 
+    background: #16213e; 
+    border-radius: 10px; 
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1.2em;
+}
+
+#features { 
+    background: #0f3460; 
+    border-radius: 10px; 
+    margin-top: 20px; 
+}
+
+#gameplay { 
+    background: #1a1a2e; 
+    border-radius: 10px; 
+    margin-top: 20px; 
+}
+        
+.features-grid, .gameplay-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 2rem; 
+}
+
+.card { 
+    background: rgba(255,255,255,0.1); 
+    padding: 2rem; 
+    border-radius: 10px; 
+    text-align: center;
+    transition: transform 0.3s;
+    animation: fadeInUp 1s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    height: 520px;
+}
+
+.card:hover { 
+    transform: translateY(-10px); 
+}
+
+.card i { 
+    font-size: 3rem; 
+    margin-bottom: 1rem; 
+    color: #ff6b6b;
+}
+
+.card-dn {
+    background: rgba(255,255,255,0.1); 
+    padding: 2rem; 
+    border-radius: 10px; 
+    text-align: center;
+    transition: transform 0.3s;
+    animation: fadeInUp 1s ease;
+}
+
+.card-dn:hover {
+    transform: translateY(-10px);
+}
+        
+/* Футер */
+footer { 
+    background: #000;
+    color: rgba(100, 100, 100, 120);
+    text-align: center; 
+    padding: 2rem; 
+}
+
+img {
+    border-radius: 10px;
+    width: 295px;
+    margin-bottom: 10px;
+}
+        
+/* Анимации */
+@keyframes fadeInUp { 
+    from { 
+        opacity: 0; transform: translateY(30px); 
+    } to { 
+        opacity: 1; transform: translateY(0); 
+    } 
+}
+        
+/* Мобильная адаптация */
+@media (max-width: 768px) {
+    #hero h1 { font-size: 2.5rem; }
+    #hero p { font-size: 1.2rem; }
+    nav ul { display: none; }
+    h2 { font-size: 2rem; }
+}

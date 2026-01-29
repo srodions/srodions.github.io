@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nestal - Сайт разработчика игр</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1><b>Nestal</b></h1>
+            <ul>
+                <li><a href="#hero">Главная</a></li>
+                <li><a href="#about">Об игре</a></li>
+                <li><a href="#features">Возможности</a></li>
+                <li><a href="#gameplay">Геймплей</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="hero">
+        <h1><b>Arcwell</b></h1>
+        <p>Классическое 2D приключение в пиксель-арте. Исследуй мир, сражайся с боссами.</p>
+        <a href="#gameplay" class="btn">Играть сейчас</a>
+    </section>
+    
+    <section id="about">
+        <h2><b>Об игре</b></h2>
+        <p><b>Arcwell</b> — это <b>ретро-2D платформер</b>, вдохновленный классикой 80-х. Собирай артефакты, улучшай героя и побеждай демоническое зло. Игра создана с нуля на <b>чистом C</b>, что идеально для фанатов "хенд-мейд" игр.</p>
+    </section>
+    
+    <section id="features">
+        <h2><b>Возможности</b></h2>
+        <div class="features-grid">
+            <div class="card">
+                <img src="./1.png">
+                <h3>Пиксель-арт</h3>
+                <p>Красочная графика в стиле NES/SNES.</p>
+            </div>
+            <div class="card">
+                <img src="./2.png">
+                <h3>Бои</h3>
+                <p>Динамичные сражения с 5+ врагами.</p>
+            </div>
+            <div class="card">
+                <img src="./windows.svg" style="width: 175px;">
+                <img src="./linux.svg" style="width: 175px;">
+                <h3>Кроссплатформенность</h3>
+                <p>Поддержка Windows и Linux.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="gameplay">
+        <h2><b>Геймплей</b></h2>
+        <div class="gameplay-grid">
+            <div class="card-dn">
+                <h3>Уровни</h3>
+                <p>5 уникальных уровней с секретами и боссами.</p>
+            </div>
+            <div class="card-dn">
+                <h3>Уникальные способности</h3>
+                <p>Разблокируй уникальные способности главного героя.</p>
+            </div>
+            <div class="card-dn">
+                <h3>Мультиплеер</h3>
+                <p>Co-op для 2 игроков локально.</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="#" class="btn" onclick="alert('Скачивание демо версии... (в разработке)')">Скачать демо</a>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 Nestal Games. Все права защищены. Сделано с ❤️ для геймеров.</p>
+    </footer>
+</body>
+</html>
